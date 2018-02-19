@@ -1,5 +1,7 @@
 We provide a virtual machine (VM) with the Ubuntu 16.04 LTS operating system and some common software packages that are useful for the hackathon such as [ROS](http://www.ros.org) and [Gazebo](http://gazebosim.org).
 
+**DISCLAIMER:** During setup of the virtual machine, 3rd party tools and libraries are downloaded.
+
 ## Prerequisites
 
 ### Hardware requirements
