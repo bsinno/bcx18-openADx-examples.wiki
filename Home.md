@@ -1,7 +1,7 @@
 
 
 ## Tooling
-* [Slack Workspace](Slack-Workspace)
+* [Slack Workspace](Slack-Workspace) for questions and announcements
 * [VM Setup](Preparation%3A-Setup-of-virtual-machine)
 * [Useful ROS Commands](Useful-ROS-Commands)
 
