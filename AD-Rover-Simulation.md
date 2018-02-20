@@ -57,7 +57,7 @@ RViz visualization is possible with some additional work:
 1. `<node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher" />`
 2. `<node name="robot_state_publisher" pkg="robot_state_publisher" type="state_publisher" />`
 ### RViz 2
-* For running the ROS 2 version of RViz, e.g. on a Windows host, you need to translate the ROS 1 messages from the rover simulation to ROS 2 messages. This may be done with the [ROS bridge](https://github.com/ros2/ros1_bridge) which you can start with `ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics` after sourcing both ROS1 and ROS2 setup scripts.
+* For running the ROS 2 version of RViz, e.g. on a Windows host ([installation instructions](https://github.com/ros2/ros2/wiki/Windows-Install-Binary)), you need to translate the ROS 1 messages from the rover simulation to ROS 2 messages. This may be done with the [ROS bridge](https://github.com/ros2/ros1_bridge) which you can start with `ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics` after sourcing both ROS1 and ROS2 setup scripts.
 * Again you need to relay camera info messages to a different topic. For this run `rosrun topic_tools relay /rover/front/camera_front_info /rover/front/image_front_raw/camera_info`.
 * The file `~/.tmuxinator/rover-bridge-rviz2-camera-display.yml` should give you a head start.
 ## Network interference
