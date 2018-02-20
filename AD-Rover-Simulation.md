@@ -29,14 +29,14 @@ There are several ways to start a rover simulation:
 ## Steering
 * manual mode
   * with the exception of the line follower this is the default configuraiton for all simulations
-  * the parameter `SYSID_MYGCS` has to be set to 1 via
-    * `rosrun mavros mavparam set SYSID_MYGCS 1`
-    * `param set SYSID_MYGCS 1` in the MAV-proxy console
-  * In the MAV-proxy console you may use `rc 1 yaw` or `rc 3 throttle` with values between 1100 and 1900 for `yaw` and `throttle`
-* steering via ROS commands
   * the parameter `SYSID_MYGCS` has to be set to 255 via
     * `rosrun mavros mavparam set SYSID_MYGCS 255`
     * `param set SYSID_MYGCS 255` in the MAV-proxy console
+  * In the MAV-proxy console you may use `rc 1 yaw` or `rc 3 throttle` with values between 1100 and 1900 for `yaw` and `throttle`
+* steering via ROS commands
+  * the parameter `SYSID_MYGCS` has to be set to 1 via
+    * `rosrun mavros mavparam set SYSID_MYGCS 1`
+    * `param set SYSID_MYGCS 1` in the MAV-proxy console
   * `rostopic pub /mavros/rc/override mavros_msgs/OverrideRCIn '[yaw, 0, throttle, 0, 0, 0, 0, 0]'` with `yaw` and `throttle` values between 1100 and 1900
 * steering via a ROS node
   * An exemplatory ROS node is provided in `~/local-ros-nodes/rover_control/src/rover_control.py`.
