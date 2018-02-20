@@ -30,7 +30,7 @@ to download the repository containing setup scripts and example code.
 
 ## Launching the VM
 
-You can launch the VM by running the following command from the `bcx18-openADx-examples/vbox` directory:
+You can launch the VM by running the following command from the `bcx18-openADx-examples` directory:
 ```bash
 $ vagrant up
 ```
@@ -46,7 +46,7 @@ if the VM is still running, or start the VM using
 ```bash
 $ vagrant up --provision
 ```
-Note that some artifacts of the provisioning are stored in `bcx18-openADx-examples/vbox/shared`. The provisioner will use those files which speeds up provisioning. If you encounter problems, however, consider emptying the `shared` directory. 
+Note that some artifacts of the provisioning are stored in `bcx18-openADx-examples/shared`. The provisioner will use those files which speeds up provisioning. If you encounter problems, however, consider emptying the `shared` directory. 
 
 ## Testing your setup
 Run
