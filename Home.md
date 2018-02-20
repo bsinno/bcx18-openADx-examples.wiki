@@ -6,7 +6,7 @@ On the following pages you will find useful information to get you started with
 
 ## Tooling
 * [Slack Workspace](Slack-Workspace) for questions and announcements
-* [Virtual Machine Setup](Preparation%3A-Setup-of-virtual-machine) for local rover simulation. Alternatively, we host some VMs in Azure. For more information, contact the hack coaches
+* [Virtual Machine Setup](Preparation%3A-Setup-of-virtual-machine) for local rover simulation. Alternatively, we host some VMs in Azure. For more information, contact the hack coaches via the Slack channel
 * [Useful ROS Commands](Useful-ROS-Commands) to get you started with ROS command line tools
 
 ## Data
