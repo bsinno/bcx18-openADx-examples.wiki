@@ -1,7 +1,7 @@
-# Install ros-kinetic
+## Install ros-kinetic
 https://www.ros.org
 
-# Navio2
+## Navio2
 https://docs.emlid.com/navio2/common/dev/navio-repository-cloning/
 
 Use pwm for driving ~/Navio/../Servo.py or .cpp
@@ -17,7 +17,7 @@ Servo Signals
 2000 ms Pos
 
 
-# 3D Camera: Orbbec Astra
+## 3D Camera: Orbbec Astra
 http://wiki.ros.org/astra_camera
 
 roslaunch astra_launch astrapro.launch
@@ -25,7 +25,8 @@ roslaunch astra_launch astrapro.launch
 http://wiki.ros.org/usb_cam
 rosrun usb_cam (?)
 
-# NAVIO BOARD
+## Boards
+### NAVIO BOARD
 
 pi@navio (Debian RT Kernel)
 pw:
@@ -36,7 +37,7 @@ LAN
 WLAN
 10.0.126.17
 
-# ORBBEC BOARD
+### ORBBEC BOARD
 
 bcx@ad-rover (Ubuntu) (ros astra node only works with ubuntu) 
 pw:
