@@ -1,8 +1,7 @@
-## Slack Workspace
+## Slack Workspace 
+We provide a [Slack](https://slack.com) channel for public announcements during the Hack Challenge.
 
 `https://bcx18adhc.slack.com`
-
-We provide a [Slack](https://slack.com) channel for public announcements during the Hack Challenge.
 
 ## Each team should nominate a contact person 
 
