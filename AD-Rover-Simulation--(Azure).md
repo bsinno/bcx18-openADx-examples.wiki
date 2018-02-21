@@ -9,7 +9,7 @@ After launching a simulation as described [here](https://github.com/bsinno/bcx18
 Then type the following:
 ```bash
 $ cd ~/gzweb
-& npm start
+$ npm start
 ```
 After a moment, the web server will be running. You can then connect your browser to the address http://ros-N.eastus.cloudapp.azure.com:8080 where `N` is the VM ID given to you by the hack coaches.
 
