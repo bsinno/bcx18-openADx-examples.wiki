@@ -5,7 +5,12 @@ We provide a virtual machine (VM) with the Ubuntu 16.04 LTS operating system and
 ## Prerequisites
 
 ### Hardware requirements
-We recommend *at least* 2 CPUs and 4GB RAM for exclusive use of the VM. 
+We recommend *at least* 2 CPUs and 8GB RAM for exclusive use of the VM.
+**Important:** if you have less than 16GB RAM, you need to run the following command before executing `vagrant up` as described below:
+```bash
+$ export VBOX_MEMSIZE=4096
+```
+This gives the VM only 4 GB RAM instead of the default (8GB).
 
 ### Setup your computer
 Make sure that the VT extensions are activated in the BIOS. For details please refer to instructions of your manufacturer.
