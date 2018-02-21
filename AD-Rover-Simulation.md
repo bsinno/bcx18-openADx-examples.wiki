@@ -1,6 +1,6 @@
 # General information
 ## Links
-* [Configuration](http://docs.erlerobotics.com/simulation/configuring_your_environment) (already performed during VM provisioning)
+* [Configuration](http://docs.erlerobotics.com/simulation/configuring_your_environment) (already performed during [VM Provisioning](https://github.com/bsinno/bcx18-openADx-examples/wiki/Preparation:-Setup-of-virtual-machine))
 * Tutorials: 
   * completely integrated: [1](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_1), [2](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_2), [3](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_3)
   * partially integrated: [4](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_4), [5](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_5)
